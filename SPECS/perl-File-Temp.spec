@@ -2,7 +2,7 @@
 Name:           perl-File-Temp
 # Normalized version, compete with perl.spec
 Version:        0.230.600
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Return name and handle of a temporary file safely
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -75,6 +75,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.230.600-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Jun 25 2018 Petr Pisar <ppisar@redhat.com> - 0.230.600-1
 - 0.2306 bump
 
